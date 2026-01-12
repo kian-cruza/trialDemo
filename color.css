@@ -1,0 +1,46 @@
+body {
+    background-image: url('Alfheim.jpg');
+    background-size: 100% 110%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+h1 {
+    text-align: center;
+    font-size: 75px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: rgb(175, 181, 108);
+    border-radius: 10px;
+}
+.shop {
+    background-color:aquamarine;
+    background-blend-mode: overlay;
+    padding: 20px;
+    margin: 50px;
+    margin-left: 200px;
+    margin-right: 200px;
+    border-radius: 10px;
+}
+table {
+    font-family: arial, sans-serif;
+    border-collapse: separate;
+    border-radius: 10px;
+    width: 100%;
+    border-style: solid;
+    padding: 8px;
+    border: 2px solid pink;
+}
+th, td {
+    border: 2px solid pink;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: dashed;                                 ;
+}
+tr:nth-child(even) {
+    background-color: rgb(113, 229, 148);
+}
+caption {
+    font-size: 100px;
+    font-family: Impact, 'Arial Narrow Bold', sans-serif;
+    color: blueviolet;
+}
